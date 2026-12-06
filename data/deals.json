@@ -2,85 +2,33 @@
   "metadata": {
     "title": "הטבות יום מאסטרקארד | Mastercard Day Israel",
     "source": "https://www.mastercard.com/il/he/%D7%90%D7%99%D7%A9%D7%99/find-a-card/card-benefits/mastercard-day.html",
-    "last_updated": "2026-11-29T15:26:00.005831+00:00",
-    "total_deals": 44,
+    "last_updated": "2026-12-06T15:31:41.000859+00:00",
+    "total_deals": 45,
     "categories": [
       "הכל",
-      "קולינריה ומסעדות",
+      "לבית ולמשפחה",
       "צרכנות ופנאי",
       "אופנה ולייף סטייל",
-      "לבית ולמשפחה",
+      "קולינריה ומסעדות",
       "חשמל וטכנולוגיה",
       "תיירות ונופש"
     ]
   },
   "deals": [
     {
-      "id": "dominos-offer",
-      "brand": "דומינו'ס",
-      "title": "2 פיצות משפחתיות ומוצר נלווה ב-130 ₪ בדומינו'ס",
-      "discount": "מחיר מבצע: ₪130",
-      "discount_numeric": 130,
-      "discount_type": "special_price",
-      "ongoing_discount": null,
-      "min_spend": null,
-      "min_spend_numeric": 0,
-      "coupon": "MDAY130",
-      "url": "https://www.dominos.co.il/?deepLinkCouponId=MDAY10",
-      "image": "https://www.mastercard.com/content/dam/mccom/eu/israel/mastercard-day/dominos-promo-image_1280x720.jpg",
-      "category": "קולינריה ומסעדות",
-      "validity": "10 בחודש בלבד",
-      "validity_code": "only_10th",
-      "valid_days": [
-        10
-      ],
-      "terms_bullets": [
-        "📍 ערוץ: באתר אונליין",
-        "🛵 בהזמנת משלוח בלבד"
-      ],
-      "description": "תקף ב10 בחודש בלבד. תקף על הזמנת משלוח בלבד (לא כולל תוספות ודמי משלוח) . בהזנת קוד קופון MDAY130 באתר או באפליקציית דומינו'ס. תקף ב-10 בחודש בלבד. בכפוף לתקנון המלא קוד קופון: MDAY130 לתקנון",
-      "updated_at": "2026-11-08T06:29:46Z"
-    },
-    {
-      "id": "bits-offer",
-      "brand": "Bits of Gold",
-      "title": "עד ₪50 הנחה מעמלת הבסיס ברכישת מטבעות דיגיטליים ב bits of gold",
-      "discount": "עד ₪50 הנחה",
-      "discount_numeric": 50,
-      "discount_type": "fixed_discount",
-      "ongoing_discount": null,
+      "id": "hollandia-offer",
+      "brand": "Hollandia",
+      "title": "61% הנחה על מזרן Tempur Pro באתר Hollandia",
+      "discount": "61% הנחה",
+      "discount_numeric": 61,
+      "discount_type": "percent",
+      "ongoing_discount": "61% הנחה",
       "min_spend": null,
       "min_spend_numeric": 0,
       "coupon": "MASTERCARDAY",
-      "url": "https://www.bitsofgold.co.il/",
-      "image": "https://www.mastercard.com/content/dam/mccom/eu/israel/mastercard-day/bits-of-gold-promo-image_1280x720.jpg",
-      "category": "צרכנות ופנאי",
-      "validity": "10 בחודש בלבד",
-      "validity_code": "only_10th",
-      "valid_days": [
-        10
-      ],
-      "terms_bullets": [
-        "💳 תקף למשלמים בכרטיס אשראי מאסטרקארד",
-        "📄 בכפוף לתקנון המלא של בית העסק"
-      ],
-      "description": "ברכישת מטבעות ב-₪1,000 ומעלה בכרטיס אשראי. תקף ב-10 בחודש בלבד ובכפוף לתקנון המלא. החברה רשאית לשנות ו\\או להפסיק את ההטבה בכל עת. ט.ל.ח. קוד קופון: MASTERCARDAY לתקנון",
-      "updated_at": "2026-11-08T06:32:06Z"
-    },
-    {
-      "id": "terminal-offer",
-      "brand": "TerminalX",
-      "title": "₪50 הנחה ברכישת ₪250 ומעלה באתר TerminalX",
-      "discount": "₪50 הנחה",
-      "discount_numeric": 50,
-      "discount_type": "fixed_discount",
-      "ongoing_discount": "₪50 הנחה",
-      "min_spend": "₪250",
-      "min_spend_numeric": 250,
-      "coupon": "MASTERCARDAY11",
-      "url": "https://www.terminalx.com/women",
-      "image": "https://www.mastercard.com/content/dam/mccom/eu/israel/mastercard-day/terminal-x-promo-image_1280x720.jpg",
-      "category": "אופנה ולייף סטייל",
+      "url": "https://hollandia.co.il/products/**G-**M-tempur-blaze__;15vXmdeh15DXkteZ15nXnteZ16DXkg!!NDdRaFrjhKsg!qpfcp1ZCVq3kG6gBDBKthDgdVexv9BiIqMPuUj7SSERl93AIlopnB9248bmT3bxC2m7msRvG9EFrbyq5ULqgMoo$",
+      "image": "https://www.mastercard.com/content/dam/mccom/eu/israel/mastercard-day/Hollandia%20Aug%20.png",
+      "category": "לבית ולמשפחה",
       "validity": "10 בחודש בלבד",
       "validity_code": "only_10th",
       "valid_days": [
@@ -118,11 +66,64 @@
       ],
       "terms_bullets": [
         "📍 ערוץ: באתר אונליין",
+        "⚠️ ללא כפל מבצעים והנחות למועדוני לקוחות",
+        "📦 מלאי ההטבות מוגבל"
+      ],
+      "description": "תקף ב-10 בחודש על מזרן Medium Firm בלבד. 4847 ש\"ח במקום 12,427 ש\"ח. ו\\או עד גמר המלאי באתר Hollandia. לא כולל כפל הנחות ומבצעים למועדוני לקוחות. בלעדי למשלמים בכרטיס אשראי מאסטרקארד. מתן ההטבה וטיב המוצרים ו\\או השירותים באחריות בית העסק בלבד. בכפוף לתקנון המלא. למימוש דרך הלינק הייעודי לתקנון",
+      "updated_at": "2026-12-01T09:03:39Z"
+    },
+    {
+      "id": "bits-offer",
+      "brand": "Bits of Gold",
+      "title": "עד ₪50 הנחה מעמלת הבסיס ברכישת מטבעות דיגיטליים ב bits of gold",
+      "discount": "עד ₪50 הנחה",
+      "discount_numeric": 50,
+      "discount_type": "fixed_discount",
+      "ongoing_discount": null,
+      "min_spend": null,
+      "min_spend_numeric": 0,
+      "coupon": "MASTERCARDAY",
+      "url": "https://www.bitsofgold.co.il/",
+      "image": "https://www.mastercard.com/content/dam/mccom/eu/israel/mastercard-day/bits-of-gold-promo-image_1280x720.jpg",
+      "category": "צרכנות ופנאי",
+      "validity": "10 בחודש בלבד",
+      "validity_code": "only_10th",
+      "valid_days": [
+        10
+      ],
+      "terms_bullets": [
+        "💳 תקף למשלמים בכרטיס אשראי מאסטרקארד",
+        "📄 בכפוף לתקנון המלא של בית העסק"
+      ],
+      "description": "ברכישת מטבעות ב-₪1,000 ומעלה בכרטיס אשראי. תקף ב-10 בחודש בלבד ובכפוף לתקנון המלא. החברה רשאית לשנות ו\\או להפסיק את ההטבה בכל עת. ט.ל.ח. קוד קופון: MASTERCARDAY לתקנון",
+      "updated_at": "2026-11-08T06:32:06Z"
+    },
+    {
+      "id": "terminal-offer",
+      "brand": "TerminalX",
+      "title": "₪50 הנחה ברכישת ₪250 ומעלה באתר TerminalX",
+      "discount": "₪50 הנחה",
+      "discount_numeric": 50,
+      "discount_type": "fixed_discount",
+      "ongoing_discount": null,
+      "min_spend": "₪250",
+      "min_spend_numeric": 250,
+      "coupon": "MASTERCARDAY12",
+      "url": "https://www.terminalx.com/women",
+      "image": "https://www.mastercard.com/content/dam/mccom/eu/israel/mastercard-day/terminal-x-promo-image_1280x720.jpg",
+      "category": "אופנה ולייף סטייל",
+      "validity": "10 בחודש בלבד",
+      "validity_code": "only_10th",
+      "valid_days": [
+        10
+      ],
+      "terms_bullets": [
+        "📍 ערוץ: באתר אונליין",
         "🏷️ מינימום קנייה: ₪250",
         "🔄 כולל כפל מבצעים | ללא כפל קופונים"
       ],
-      "description": "המבצע תקף ב- 10 בחודש בלבד ובכפוף לתקנון המלא. כולל כפל מבצעים, לא כולל כפל קופונים. קוד קופון: MASTERCARDAY11 לתקנון",
-      "updated_at": "2026-11-08T06:22:39Z"
+      "description": "המבצע תקף ב- 10 בחודש בלבד ובכפוף לתקנון המלא. כולל כפל מבצעים, לא כולל כפל קופונים. קוד קופון: MASTERCARDAY12 לתקנון",
+      "updated_at": "2026-12-01T09:11:26Z"
     },
     {
       "id": "macd-offer",
@@ -210,63 +211,6 @@
       "updated_at": "2026-11-08T06:28:13Z"
     },
     {
-      "id": "hollandia-offer",
-      "brand": "Hollandia",
-      "title": "45% הנחה על כיסא Tempur Blaze באתר Hollandia",
-      "discount": "45% הנחה",
-      "discount_numeric": 45,
-      "discount_type": "percent",
-      "ongoing_discount": "45% הנחה",
-      "min_spend": null,
-      "min_spend_numeric": 0,
-      "coupon": "MASTERCARDAY",
-      "url": "https://hollandia.co.il/products/**G-**M-tempur-blaze__;15vXmdeh15DXkteZ15nXnteZ16DXkg!!NDdRaFrjhKsg!qpfcp1ZCVq3kG6gBDBKthDgdVexv9BiIqMPuUj7SSERl93AIlopnB9248bmT3bxC2m7msRvG9EFrbyq5ULqgMoo$",
-      "image": "https://www.mastercard.com/content/dam/mccom/eu/israel/mastercard-day/Hollandia%20Nov%20(1).png",
-      "category": "לבית ולמשפחה",
-      "validity": "10-11 בחודש",
-      "validity_code": "10_11th",
-      "valid_days": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16,
-        17,
-        18,
-        19,
-        20,
-        21,
-        22,
-        23,
-        24,
-        25,
-        26,
-        27,
-        28,
-        29,
-        30,
-        31
-      ],
-      "terms_bullets": [
-        "📍 ערוץ: באתר אונליין",
-        "⚠️ ללא כפל מבצעים והנחות למועדוני לקוחות",
-        "📦 מלאי ההטבות מוגבל"
-      ],
-      "description": "תקף ב-10 וב-11 בחודש ו\\או עד גמר המלאי באתר Hollandia. לא כולל כפל הנחות ומבצעים למועדוני לקוחות. בלעדי למשלמים בכרטיס אשראי מאסטרקארד. מתן ההטבה וטיב המוצרים ו\\או השירותים באחריות בית העסק בלבד. בכפוף לתקנון המלא. קוד קופון: MASTERCARDAY לתקנון",
-      "updated_at": "2026-11-09T14:37:45Z"
-    },
-    {
       "id": "bug-offer",
       "brand": "BUG",
       "title": "עד 30% הנחה על מגוון מוצרים באתר BUG",
@@ -302,7 +246,7 @@
       "ongoing_discount": "₪30 הנחה",
       "min_spend": "₪200",
       "min_spend_numeric": 200,
-      "coupon": "MASTERCARDAY11",
+      "coupon": "MASTERCARDAY12",
       "url": "https://www.wineroute.co.il/product-category/יין/",
       "image": "https://www.mastercard.com/content/dam/mccom/eu/israel/mastercard-day/Winerouth-promo-image_1280x720.jpg",
       "category": "קולינריה ומסעדות",
@@ -347,8 +291,8 @@
         "⚠️ ללא כפל הנחות",
         "🍷 תקף על קטגוריית היין בלבד"
       ],
-      "description": "*תקף על קטגוריית היין בלבד. משלוחים חינם מעל 300 ש”ח לכל הארץ. תקף ב-10 בחודש בלבד. תקף על כל האתר בלבד. ההנחה תינתן ברכישת 200 ש”ח ומעלה (לא כולל עלות המשלוח, על קטגוריית היין בלבד). לא כולל כפל הנחות וקופונים. מתן ההטבה וטיב המוצרים ו\\או השירותים באחריות בית העסק בלבד. בכפוף לתקנון המלא. קוד קופון: MASTERCARDAY11 לתקנון",
-      "updated_at": "2026-11-08T06:29:00Z"
+      "description": "*תקף על קטגוריית היין בלבד. משלוחים חינם מעל 300 ש”ח לכל הארץ. תקף ב-10 בחודש בלבד. תקף על כל האתר בלבד. ההנחה תינתן ברכישת 200 ש”ח ומעלה (לא כולל עלות המשלוח, על קטגוריית היין בלבד). לא כולל כפל הנחות וקופונים. מתן ההטבה וטיב המוצרים ו\\או השירותים באחריות בית העסק בלבד. בכפוף לתקנון המלא. קוד קופון: MASTERCARDAY12 לתקנון",
+      "updated_at": "2026-12-01T09:12:15Z"
     },
     {
       "id": "Mishaloch-offer",
@@ -362,7 +306,7 @@
       "min_spend_numeric": 0,
       "coupon": "MASTERCARDAY",
       "url": "https://www.mishloha.co.il/?is_retargeting=true&source_caller=ui&shortlink=juxydi5u&c=Mastercard&pid=Moadon&af_xp=custom&af_reengagement_window=30d",
-      "image": "https://www.mastercard.com/content/dam/mccom/eu/israel/mastercard-day/mishloha-promo-image_1280x720.jpg",
+      "image": "https://www.mastercard.com/content/dam/mccom/eu/israel/mastercard-day/Mishaloch%20-%20grid%201280x720%20-%202026-12.jpg",
       "category": "קולינריה ומסעדות",
       "validity": "10 בחודש בלבד",
       "validity_code": "only_10th",
@@ -375,34 +319,7 @@
         "📄 בכפוף לתקנון המלא של בית העסק"
       ],
       "description": "לקוחות קיימים נהנים מ-₪10 הנחה בהזמנה בכל 10 בחודש. בנוסף צבירת עלות המשלוח לארנק במאות מסעדות משתתפות וקאשבק במאות מסעדות משתתפות. קופון NEWMASTERCARD מוגבל למימוש חד פעמי למשתמש חדש. קופון MASTERCARDAY הינו ללא הגבלת מימושים. קוד קופון ללקוחות חדשים: NEWMASTERCARD קוד קופון ללקוחות קיימים: MASTERCARDAY לתקנון",
-      "updated_at": "2026-11-12T12:55:36Z"
-    },
-    {
-      "id": "airalo-offer",
-      "brand": "Airalo",
-      "title": "עד 25% הנחה ב-Airalo לכבוד בלאק פריידיי",
-      "discount": "עד 25% הנחה",
-      "discount_numeric": 25,
-      "discount_type": "percent",
-      "ongoing_discount": null,
-      "min_spend": null,
-      "min_spend_numeric": 0,
-      "coupon": "MASTERCARDAY",
-      "url": "https://www.airalo.com/he",
-      "image": "https://www.mastercard.com/content/dam/mccom/eu/israel/mastercard-day/airalo-promo-image_1280x720.jpg",
-      "category": "תיירות ונופש",
-      "validity": "10 בחודש בלבד",
-      "validity_code": "only_10th",
-      "valid_days": [
-        10
-      ],
-      "terms_bullets": [
-        "📍 ערוץ: באתר אונליין, באפליקציה",
-        "💳 תקף למשלמים בכרטיס אשראי מאסטרקארד",
-        "📄 בכפוף לתקנון המלא של בית העסק"
-      ],
-      "description": "נוסעים לחו״ל? נהנים מ-15% הנחה על כל חבילות הגלישה של Airalo עם הקוד MASTERCARDAY. לכבוד בלאק פריידיי, מקבלים 25% הנחה על חבילות גלישה ללא הגבלה (Unlimited) עם הקוד MASTERCARDIL25, עד 30 בנובמבר 2026. מזינים את הקוד המתאים בעמוד התשלום באתר או באפליקציה. בכפוף לתקנון המלא. קוד קופון: MASTERCARDAY קוד קופון: MASTERCARDIL25 לתקנון",
-      "updated_at": "2026-11-19T13:24:38Z"
+      "updated_at": "2026-12-01T13:00:56Z"
     },
     {
       "id": "soho-offer",
@@ -514,6 +431,89 @@
       "updated_at": "2026-11-08T06:24:58Z"
     },
     {
+      "id": "airalo-offer",
+      "brand": "Airalo",
+      "title": "20% הנחה על חבילות גלישה בעשרות יעדים  ב Airalo",
+      "discount": "20% הנחה",
+      "discount_numeric": 20,
+      "discount_type": "percent",
+      "ongoing_discount": "15% הנחה",
+      "min_spend": null,
+      "min_spend_numeric": 0,
+      "coupon": "MASTERCARDAY",
+      "url": "https://www.airalo.com/he",
+      "image": "https://www.mastercard.com/content/dam/mccom/eu/israel/mastercard-day/airalo-promo-image_1280x720.jpg",
+      "category": "תיירות ונופש",
+      "validity": "20% הנחה ב-10-11 | 15% הנחה כל החודש",
+      "validity_code": "10_11th_and_all_month",
+      "valid_days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "terms_bullets": [
+        "📅 15% הנחה תקפים בכל שאר ימות החודש באותו קוד קופון",
+        "⚡ הנחת שיא מוגדלת ב-10-11 בחודש",
+        "📍 ערוץ: באתר אונליין"
+      ],
+      "description": "ההטבה זמינה באתר Airalo, ביעדים השונים בעולם. 20% הנחה תקפים בתאריכים לרוכשים ב-10-11 בחודש. 15% הנחה תקפים במהלך כל ימות החודש בשימוש באותו קוד קופון MASTERCARDAY. מתן ההטבה וטיב המוצרים ו\\או השירותים באחריות בית העסק בלבד. בכפוף לתקנון המלא. קוד קופון: MASTERCARDAY לתקנון",
+      "updated_at": "2026-12-01T08:36:48Z"
+    },
+    {
+      "id": "Bunique-offer",
+      "brand": "B.unique",
+      "title": "20% הנחה על כל הנעליים באתר ובחנויות B.unique.",
+      "discount": "20% הנחה",
+      "discount_numeric": 20,
+      "discount_type": "percent",
+      "ongoing_discount": null,
+      "min_spend": null,
+      "min_spend_numeric": 0,
+      "coupon": "MASTERCARDAY",
+      "url": "https://did.li/GRZlC",
+      "image": "https://www.mastercard.com/content/dam/mccom/eu/israel/mastercard-day/B.unique.png",
+      "category": "אופנה ולייף סטייל",
+      "validity": "10 בחודש בלבד",
+      "validity_code": "only_10th",
+      "valid_days": [
+        10
+      ],
+      "terms_bullets": [
+        "📍 ערוץ: באתר אונליין, בסניפים/חנויות",
+        "🔄 כולל כפל מבצעים | ללא כפל קופונים"
+      ],
+      "description": "תקף באתר ובחנויות כולל כפל מבצעים, לא כולל כפל קופונים. תקף ב-10 בחודש בלבד. מתן ההטבה וטיב המוצרים ו\\או השירותים באחריות בית העסק בלבד. בכפוף לתקנון המלא. קוד קופון: MASTERCARDAY לתקנון",
+      "updated_at": "2026-12-01T08:40:06Z"
+    },
+    {
       "id": "careline-offer",
       "brand": "Careline",
       "title": "20% הנחה באתר Careline",
@@ -601,7 +601,7 @@
       "ongoing_discount": null,
       "min_spend": null,
       "min_spend_numeric": 0,
-      "coupon": "&nbsp;Mastercard_natbag",
+      "coupon": "&nbsp;Mastercard_natbag_dec",
       "url": "https://www.gett.com/il/download?af_xp=text&registration_origin=partner_mastercard&referrer=partner_mastercard&source_caller=ui&pid=partner_mastercard&is_retargeting=true&deeplink=coupon_code_screen&action=view&shortlink=7sgf17w6&deep_link_value=%22action%3Dview%26deeplink%3Dcoupon_code_screen%26referrer%3Dpartner_mastercard%26registration_origin%3Dpartner_mastercard%22&af_reengagement_window=7d&c=partner_mastercard_website",
       "image": "https://www.mastercard.com/content/dam/mccom/eu/israel/mastercard-day/Gett%20june.png",
       "category": "תיירות ונופש",
@@ -615,8 +615,8 @@
         "💳 תקף למשלמים בכרטיס אשראי מאסטרקארד",
         "📄 בכפוף לתקנון המלא של בית העסק"
       ],
-      "description": "תקף בהזמנת נסיעת מונית לנתב\"ג בלבד. ותקף להטענה באפליקציה ב-10 בחודש בלבד וניתן למימוש עד ה-30\\31 לאותו חודש. כפוף לרישום באפליקציית Gett. מתן ההטבה וטיב המוצרים ו\\או השירותים באחריות בית העסק בלבד. בכפוף לתקנון המלא. קוד קופון: Mastercard_natbag לתקנון",
-      "updated_at": "2026-11-08T06:36:03Z"
+      "description": "תקף בהזמנת נסיעת מונית לנתב\"ג בלבד. ותקף להטענה באפליקציה ב-10 בחודש בלבד וניתן למימוש עד ה-30\\31 לאותו חודש. כפוף לרישום באפליקציית Gett. מתן ההטבה וטיב המוצרים ו\\או השירותים באחריות בית העסק בלבד. בכפוף לתקנון המלא. קוד קופון: Mastercard_natbag_dec לתקנון",
+      "updated_at": "2026-12-01T09:24:34Z"
     },
     {
       "id": "lee-copper-offer",
@@ -939,6 +939,32 @@
       "updated_at": "2026-11-08T06:30:44Z"
     },
     {
+      "id": "olam-offer",
+      "brand": "עולם הקולנוע והחשמל",
+      "title": "15% הנחה על קטגוריית החימום באתר ובחנויות עולם הקולנוע והחשמל",
+      "discount": "15% הנחה",
+      "discount_numeric": 15,
+      "discount_type": "percent",
+      "ongoing_discount": null,
+      "min_spend": null,
+      "min_spend_numeric": 0,
+      "coupon": "MASTERCARDAY",
+      "url": "https://www.cwc.co.il/product-category/חשמל-לבית/שואבים/",
+      "image": "https://www.mastercard.com/content/dam/mccom/eu/israel/mastercard-day/OLAM%20-%20grid%201280x720%20-%202026-12.jpg",
+      "category": "חשמל וטכנולוגיה",
+      "validity": "10 בחודש בלבד",
+      "validity_code": "only_10th",
+      "valid_days": [
+        10
+      ],
+      "terms_bullets": [
+        "📍 ערוץ: באתר אונליין, בסניפים/חנויות",
+        "🔄 כולל כפל מבצעים | ללא כפל קופונים"
+      ],
+      "description": "תקף ב-10 בחודש ב- 2026, באתר ובסניפי עולם הקולנוע והחשמל. כולל כפל מבצעים, לא כולל כפל קופונים והטבות. . מתן ההטבה וטיב המוצרים ו\\או השירותים באחריות בית העסק בלבד. בכפוף לתקנון המלא. קוד קופון: MASTERCARDAY לתקנון",
+      "updated_at": "2026-12-01T12:58:38Z"
+    },
+    {
       "id": "amazon-offer",
       "brand": "Amazon",
       "title": "10% הנחה בקנייה מעל $49 באתר Amazon",
@@ -967,35 +993,9 @@
       "updated_at": "2026-11-08T06:34:41Z"
     },
     {
-      "id": "Bunique-offer",
-      "brand": "B.unique",
-      "title": "10% הנחה על כל הנעליים והתיקים באתר ובחנויות B.unique",
-      "discount": "10% הנחה",
-      "discount_numeric": 10,
-      "discount_type": "percent",
-      "ongoing_discount": null,
-      "min_spend": null,
-      "min_spend_numeric": 0,
-      "coupon": "MASTERCARDAY",
-      "url": "https://did.li/GRZlC",
-      "image": "https://www.mastercard.com/content/dam/mccom/eu/israel/mastercard-day/B.unique.png",
-      "category": "אופנה ולייף סטייל",
-      "validity": "10 בחודש בלבד",
-      "validity_code": "only_10th",
-      "valid_days": [
-        10
-      ],
-      "terms_bullets": [
-        "📍 ערוץ: באתר אונליין, בסניפים/חנויות",
-        "🔄 כולל כפל מבצעים | ללא כפל קופונים"
-      ],
-      "description": "תקף באתר ובחנויות כולל כפל מבצעים, לא כולל כפל קופונים. תקף ב-10 בחודש בלבד. מתן ההטבה וטיב המוצרים ו\\או השירותים באחריות בית העסק בלבד. בכפוף לתקנון המלא. קוד קופון: MASTERCARDAY לתקנון",
-      "updated_at": "2026-11-08T06:24:02Z"
-    },
-    {
       "id": "ksp-offer",
       "brand": "KSP",
-      "title": "10% הנחה על כל מותגי הצעצועים והאספנות Mattel  באתר KSP",
+      "title": "10% הנחה על מגוון מוצרי חורף באתר KSP",
       "discount": "10% הנחה",
       "discount_numeric": 10,
       "discount_type": "percent",
@@ -1004,7 +1004,7 @@
       "min_spend_numeric": 0,
       "coupon": "MASTERCARDAY",
       "url": "https://ksp.co.il/link/MASTERCARD",
-      "image": "https://www.mastercard.com/content/dam/mccom/eu/israel/mastercard-day/KSP%20nov.png",
+      "image": "https://www.mastercard.com/content/dam/mccom/eu/israel/mastercard-day/KSP%20-%20grid%201280x720%20-%202026-12.jpg",
       "category": "חשמל וטכנולוגיה",
       "validity": "10 בחודש בלבד",
       "validity_code": "only_10th",
@@ -1015,8 +1015,8 @@
         "📍 ערוץ: באתר אונליין",
         "✨ כולל כפל מבצעים והנחות"
       ],
-      "description": "תקף על המוצרים המופיעים בעמוד הייעודי. תקף ב-10 בחודש כולל כפל הנחות. בכפוף לתקנון המלא. קוד קופון: MASTERCARDAY לתקנון",
-      "updated_at": "2026-11-08T06:19:47Z"
+      "description": "תקף על שמיכות, מצעים, מגבות ועוד! כולל כפל הנחות. תקף על מוצרים בלינק הייעודי. תקף ב-10 בחודש כולל כפל הנחות. בכפוף לתקנון המלא. קוד קופון: MASTERCARDAY לתקנון",
+      "updated_at": "2026-12-01T12:57:32Z"
     },
     {
       "id": "lastprice-offer",
@@ -1131,32 +1131,6 @@
       "updated_at": "2026-11-08T06:33:27Z"
     },
     {
-      "id": "yellow-offer",
-      "brand": "Yellow",
-      "title": "3 יח’ וופל גרנדה ב- 10 ₪ בלבד באפליקציית Yellow",
-      "discount": "2 יח' ב-₪10",
-      "discount_numeric": 10,
-      "discount_type": "special_price",
-      "ongoing_discount": null,
-      "min_spend": null,
-      "min_spend_numeric": 0,
-      "coupon": "MASTERCARDAY",
-      "url": "https://yellow.onelink.me/HpLh/aijxulmd",
-      "image": "https://www.mastercard.com/content/dam/mccom/eu/israel/mastercard-day/Yellow%20Aug%20.png",
-      "category": "קולינריה ומסעדות",
-      "validity": "10 בחודש בלבד",
-      "validity_code": "only_10th",
-      "valid_days": [
-        10
-      ],
-      "terms_bullets": [
-        "📍 ערוץ: באפליקציה, בסניפים/חנויות",
-        "📦 מלאי ההטבות מוגבל"
-      ],
-      "description": "תקף באפליקציית Yellow >> פעולות >> יש לי קוד קופון >> מזינים את קוד הקופון MASTERCARDAY. ההטבה תקפה להזנה ב-10 בחודש בלבד וניתן לממשה בחנויות עד ה-16 בחודש או עד גמר המלאי לפי המוקדם מביניהם. מתן ההטבה וטיב המוצרים ו\\או השירותים באחריות בית העסק בלבד. בכפוף לתקנון המלא. קוד קופון: MASTERCARDAY לתקנון",
-      "updated_at": "2026-11-08T06:28:36Z"
-    },
-    {
       "id": "rebar-offer",
       "brand": "rebar",
       "title": "₪10 הנחה בקניית משקה M לבחירתך בסניפי rebar",
@@ -1166,7 +1140,7 @@
       "ongoing_discount": null,
       "min_spend": null,
       "min_spend_numeric": 0,
-      "coupon": "MASTERCARDAY11",
+      "coupon": "MASTERCARDAY12",
       "url": "https://rebar.co.il/store/",
       "image": "https://www.mastercard.com/content/dam/mccom/eu/israel/mastercard-day/rebar-promo-image_1280x720.jpg",
       "category": "קולינריה ומסעדות",
@@ -1180,8 +1154,8 @@
         "💳 תקף למשלמים בכרטיס אשראי מאסטרקארד",
         "📄 בכפוף לתקנון המלא של בית העסק"
       ],
-      "description": "תקף למשלמים בכרטיס אשראי מאסטרקארד. תקף ב-10 בחודש בסניפי rebar בהזנת קוד קופון. ההטבה זמינה לחברי מועדון rebar בהזנת קוד קופון. בכפוף לפירוט התנאים המלאים בתקנון קוד קופון: MASTERCARDAY11 לתקנון",
-      "updated_at": "2026-11-08T06:20:36Z"
+      "description": "תקף למשלמים בכרטיס אשראי מאסטרקארד. תקף ב-10 בחודש בסניפי rebar בהזנת קוד קופון. ההטבה זמינה לחברי מועדון rebar בהזנת קוד קופון. בכפוף לפירוט התנאים המלאים בתקנון קוד קופון: MASTERCARDAY12 לתקנון",
+      "updated_at": "2026-12-01T08:37:44Z"
     },
     {
       "id": "opticana-offer",
@@ -1208,32 +1182,6 @@
       ],
       "description": "10% הנחה באתר אופטיקנה​. כולל כפל מבצעים. המבצע תקף ב-10 בחודש בלבד. בכפוף לתקנון המלא. קוד קופון: MASTERCARDAY לתקנון",
       "updated_at": "2026-11-08T06:34:24Z"
-    },
-    {
-      "id": "olam-offer",
-      "brand": "עולם הקולנוע והחשמל",
-      "title": "10% הנחה על כל קטגוריית שואבי האבק באתר ובחנויות עולם הקולנוע והחשמל",
-      "discount": "10% הנחה",
-      "discount_numeric": 10,
-      "discount_type": "percent",
-      "ongoing_discount": null,
-      "min_spend": null,
-      "min_spend_numeric": 0,
-      "coupon": "MASTERCARDAY",
-      "url": "https://www.cwc.co.il/product-category/חשמל-לבית/שואבים/",
-      "image": "https://www.mastercard.com/content/dam/mccom/eu/israel/mastercard-day/Olam%20nov.png",
-      "category": "חשמל וטכנולוגיה",
-      "validity": "10 בחודש בלבד",
-      "validity_code": "only_10th",
-      "valid_days": [
-        10
-      ],
-      "terms_bullets": [
-        "📍 ערוץ: באתר אונליין, בסניפים/חנויות",
-        "🔄 כולל כפל מבצעים | ללא כפל קופונים"
-      ],
-      "description": "תקף ב-10 בחודש ב- 2026, באתר ובסניפי עולם הקולנוע והחשמל. כולל כפל מבצעים, לא כולל כפל קופונים והטבות. . מתן ההטבה וטיב המוצרים ו\\או השירותים באחריות בית העסק בלבד. בכפוף לתקנון המלא. קוד קופון: MASTERCARDAY לתקנון",
-      "updated_at": "2026-11-08T06:21:54Z"
     },
     {
       "id": "aliexpress-offer",
@@ -1347,6 +1295,32 @@
       "updated_at": "2026-11-08T06:35:43Z"
     },
     {
+      "id": "yellow-offer",
+      "brand": "GALI",
+      "title": "פיינט גלידת בן & ג'ריס ב-10₪ בלבד באפליקציית Yellow",
+      "discount": "הטבה בלעדית",
+      "discount_numeric": 0,
+      "discount_type": "special",
+      "ongoing_discount": null,
+      "min_spend": null,
+      "min_spend_numeric": 0,
+      "coupon": "MASTERCARDAY",
+      "url": "https://yellow.onelink.me/HpLh/aijxulmd",
+      "image": "https://www.mastercard.com/content/dam/mccom/eu/israel/mastercard-day/april-2026/yellow-promo-image_1280x720.jpg",
+      "category": "קולינריה ומסעדות",
+      "validity": "10 בחודש בלבד",
+      "validity_code": "only_10th",
+      "valid_days": [
+        10
+      ],
+      "terms_bullets": [
+        "📍 ערוץ: באפליקציה, בסניפים/חנויות",
+        "📦 מלאי ההטבות מוגבל"
+      ],
+      "description": "תקף באפליקציית Yellow >> פעולות >> יש לי קוד קופון >> מזינים את קוד הקופון MASTERCARDAY. ההטבה תקפה להזנה ב-10 בחודש בלבד וניתן לממשה בחנויות עד ה-16 בחודש או עד גמר המלאי לפי המוקדם מביניהם. מתן ההטבה וטיב המוצרים ו\\או השירותים באחריות בית העסק בלבד. בכפוף לתקנון המלא. קוד קופון: MASTERCARDAY לתקנון",
+      "updated_at": "2026-12-01T09:15:00Z"
+    },
+    {
       "id": "golda-offer",
       "brand": "Golda",
       "title": "₪89 על קילו גלידה + 2 רטבים מתנה באפליקציית Golda",
@@ -1371,6 +1345,60 @@
       ],
       "description": "המבצע תקף ב- 10 לכל חודש בלבד החל משעה 9 בבוקר. תקף למזמינים באפליקציית Golda. לא כולל כפל קופונים. רטבים מתנה - שוקולד חלב + שוקולד לבן. לא כולל הזמנות עתידיות מחוץ לטווח היממה של ה-10 בחודש. אפשרות לאיסוף מהסניפים או משלוח בתוספת דמי משלוח. מתן ההטבה וטיב המוצרים ו\\או השירותים באחריות בית העסק בלבד. בכפוף לתקנון המלא. קוד קופון: MASTERCARDAY לתקנון",
       "updated_at": "2026-11-08T06:22:19Z"
+    },
+    {
+      "id": "Ontopo-offer",
+      "brand": "KSP",
+      "title": "שלמו 500 ש\"ח וקבלו גיפטקארד של ontopo על סך 600 ש\"ח למימוש במסעדות הפופולריות בישראל",
+      "discount": "הטבה בלעדית",
+      "discount_numeric": 0,
+      "discount_type": "special",
+      "ongoing_discount": null,
+      "min_spend": null,
+      "min_spend_numeric": 0,
+      "coupon": "MASTERCARDAY",
+      "url": "https://ontopo.com/he/il/giftcards",
+      "image": "https://www.mastercard.com/content/dam/mccom/eu/israel/mastercard-day/Ontopo%20-%20grid%201280x720%20-%202026-12.jpg",
+      "category": "קולינריה ומסעדות",
+      "validity": "10-11 בחודש",
+      "validity_code": "10_11th",
+      "valid_days": [
+        10,
+        11
+      ],
+      "terms_bullets": [
+        "💳 תקף למשלמים בכרטיס אשראי מאסטרקארד",
+        "📄 בכפוף לתקנון המלא של בית העסק"
+      ],
+      "description": "זמין לרכישה ב-10-11 בדצמבר 2026 ו-10-11 בינואר 2027.. תקף למסעדות המפורטות בעמוד הרכישה בלבד ולמשלמים בכרטיס מאסטרקארד. בכפוף לתקנון המלא. קוד קופון: MASTERCARDAY לתקנון",
+      "updated_at": "2026-12-01T12:44:39Z"
+    },
+    {
+      "id": "dominos-offer",
+      "brand": "דומינו'ס",
+      "title": "2 פיצות משפחתיות ב-85₪ באתר ובאפליקציית דומינו'ס",
+      "discount": "הטבה בלעדית",
+      "discount_numeric": 0,
+      "discount_type": "special",
+      "ongoing_discount": null,
+      "min_spend": null,
+      "min_spend_numeric": 0,
+      "coupon": "MDAY85",
+      "url": "https://www.dominos.co.il/?deepLinkCouponId=MDAY10",
+      "image": "https://www.mastercard.com/content/dam/mccom/eu/israel/mastercard-day/dominos-promo-image_1280x720.jpg",
+      "category": "קולינריה ומסעדות",
+      "validity": "10 בחודש בלבד",
+      "validity_code": "only_10th",
+      "valid_days": [
+        10
+      ],
+      "terms_bullets": [
+        "📍 ערוץ: באתר אונליין, באפליקציה",
+        "💳 תקף למשלמים בכרטיס אשראי מאסטרקארד",
+        "📄 בכפוף לתקנון המלא של בית העסק"
+      ],
+      "description": "תקף ב10 בחודש בלבד. תקף על הזמנה באתר ובאפליקצייה ולאיסוף מהסניפים בלבד. . בהזנת קוד קופון MDAY85 באתר או באפליקציית דומינו'ס. תקף ב-10 בחודש בלבד. בכפוף לתקנון המלא קוד קופון: MDAY85 לתקנון",
+      "updated_at": "2026-12-01T09:26:34Z"
     }
   ]
 }
