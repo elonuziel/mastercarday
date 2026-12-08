@@ -2,7 +2,7 @@
   "metadata": {
     "title": "הטבות יום מאסטרקארד | Mastercard Day Israel",
     "source": "https://www.mastercard.com/il/he/%D7%90%D7%99%D7%A9%D7%99/find-a-card/card-benefits/mastercard-day.html",
-    "last_updated": "2026-12-06T15:31:41.000859+00:00",
+    "last_updated": "2026-12-08T17:30:09.802029+00:00",
     "total_deals": 45,
     "categories": [
       "הכל",
@@ -69,8 +69,8 @@
         "⚠️ ללא כפל מבצעים והנחות למועדוני לקוחות",
         "📦 מלאי ההטבות מוגבל"
       ],
-      "description": "תקף ב-10 בחודש על מזרן Medium Firm בלבד. 4847 ש\"ח במקום 12,427 ש\"ח. ו\\או עד גמר המלאי באתר Hollandia. לא כולל כפל הנחות ומבצעים למועדוני לקוחות. בלעדי למשלמים בכרטיס אשראי מאסטרקארד. מתן ההטבה וטיב המוצרים ו\\או השירותים באחריות בית העסק בלבד. בכפוף לתקנון המלא. למימוש דרך הלינק הייעודי לתקנון",
-      "updated_at": "2026-12-01T09:03:39Z"
+      "description": "תקף ב-10 בחודש על מזרן זוגי Medium Firm בלבד. 4847 ש\"ח במקום 12,427 ש\"ח. ו\\או עד גמר המלאי באתר Hollandia. לא כולל כפל הנחות ומבצעים למועדוני לקוחות. בלעדי למשלמים בכרטיס אשראי מאסטרקארד. מתן ההטבה וטיב המוצרים ו\\או השירותים באחריות בית העסק בלבד. בכפוף לתקנון המלא. למימוש דרך הלינק הייעודי לתקנון",
+      "updated_at": "2026-12-03T07:21:51Z"
     },
     {
       "id": "bits-offer",
@@ -105,7 +105,7 @@
       "discount": "₪50 הנחה",
       "discount_numeric": 50,
       "discount_type": "fixed_discount",
-      "ongoing_discount": null,
+      "ongoing_discount": "₪50 הנחה",
       "min_spend": "₪250",
       "min_spend_numeric": 250,
       "coupon": "MASTERCARDAY12",
@@ -115,7 +115,37 @@
       "validity": "10 בחודש בלבד",
       "validity_code": "only_10th",
       "valid_days": [
-        10
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
       ],
       "terms_bullets": [
         "📍 ערוץ: באתר אונליין",
@@ -160,7 +190,7 @@
       "discount": "₪50 הנחה",
       "discount_numeric": 50,
       "discount_type": "fixed_discount",
-      "ongoing_discount": "₪50 הנחה",
+      "ongoing_discount": null,
       "min_spend": "₪250",
       "min_spend_numeric": 250,
       "coupon": "MASTERCARDAY",
@@ -170,37 +200,7 @@
       "validity": "10 בחודש בלבד",
       "validity_code": "only_10th",
       "valid_days": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16,
-        17,
-        18,
-        19,
-        20,
-        21,
-        22,
-        23,
-        24,
-        25,
-        26,
-        27,
-        28,
-        29,
-        30,
-        31
+        10
       ],
       "terms_bullets": [
         "📍 ערוץ: באתר אונליין",
@@ -243,7 +243,7 @@
       "discount": "₪30 הנחה",
       "discount_numeric": 30,
       "discount_type": "fixed_discount",
-      "ongoing_discount": "₪30 הנחה",
+      "ongoing_discount": null,
       "min_spend": "₪200",
       "min_spend_numeric": 200,
       "coupon": "MASTERCARDAY12",
@@ -253,37 +253,7 @@
       "validity": "10 בחודש בלבד",
       "validity_code": "only_10th",
       "valid_days": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16,
-        17,
-        18,
-        19,
-        20,
-        21,
-        22,
-        23,
-        24,
-        25,
-        26,
-        27,
-        28,
-        29,
-        30,
-        31
+        10
       ],
       "terms_bullets": [
         "📍 ערוץ: באתר אונליין",
@@ -802,6 +772,33 @@
       "updated_at": "2026-11-08T06:27:51Z"
     },
     {
+      "id": "iherb-offer",
+      "brand": "KSP",
+      "title": "15$ הנחה באתר ובאפליקציית iHerb",
+      "discount": "$15 הנחה",
+      "discount_numeric": 15,
+      "discount_type": "fixed_discount",
+      "ongoing_discount": null,
+      "min_spend": null,
+      "min_spend_numeric": 0,
+      "coupon": "MASTERCARDAY12",
+      "url": "https://il.iherb.com/",
+      "image": "https://www.mastercard.com/content/dam/mccom/eu/israel/mastercard-day/iHerb%20-%20grid%201280x720%20-%202026-12.jpg",
+      "category": "חשמל וטכנולוגיה",
+      "validity": "10 בחודש בלבד",
+      "validity_code": "only_10th",
+      "valid_days": [
+        10
+      ],
+      "terms_bullets": [
+        "📍 ערוץ: באתר אונליין, באפליקציה",
+        "⚠️ ללא כפל קופונים",
+        "👤 מוגבל למימוש 1 ללקוח"
+      ],
+      "description": "תקף ב-10 בחודש למשלמים בכרטיס מאסטרקארד בלבד. ללא כפל קופונים. מימוש אחד ללקוח. מלאי קופונים מוגבל. בכפוף לתקנון המלא. קוד קופון: MASTERCARDAY12 לתקנון",
+      "updated_at": "2026-12-08T10:34:56Z"
+    },
+    {
       "id": "nautica-offer",
       "brand": "Nautica",
       "title": "15% הנחה באתר ובחנויות Nautica",
@@ -1076,32 +1073,6 @@
       "updated_at": "2026-11-08T06:33:07Z"
     },
     {
-      "id": "nintendo-offer",
-      "brand": "Nintendo",
-      "title": "10% הנחה על כל אתר Nintendo",
-      "discount": "10% הנחה",
-      "discount_numeric": 10,
-      "discount_type": "percent",
-      "ongoing_discount": null,
-      "min_spend": null,
-      "min_spend_numeric": 0,
-      "coupon": "MASTERCARDAY",
-      "url": "https://www.nintendo.co.il/",
-      "image": "https://www.mastercard.com/content/dam/mccom/eu/israel/mastercard-day/Nintendo3.png",
-      "category": "חשמל וטכנולוגיה",
-      "validity": "10 בחודש בלבד",
-      "validity_code": "only_10th",
-      "valid_days": [
-        10
-      ],
-      "terms_bullets": [
-        "📍 ערוץ: באתר אונליין",
-        "🔄 כולל כפל מבצעים | ללא כפל קופונים"
-      ],
-      "description": "תקף ב-10 לחודש באתר הישראלי הרשמי בלבד ולרכושים בכרטיס מאסטרקארד, כולל כפל מבצעים (ללא כפל קופונים והנחות), בכפוף לתקנון המלא קוד קופון: MASTERCARDAY לתקנון",
-      "updated_at": "2026-11-08T06:30:25Z"
-    },
-    {
       "id": "walla-offer",
       "brand": "Walla Shops",
       "title": "10% הנחה על מגוון* מוצרים באתר Walla Shops",
@@ -1357,7 +1328,7 @@
       "min_spend": null,
       "min_spend_numeric": 0,
       "coupon": "MASTERCARDAY",
-      "url": "https://ontopo.com/he/il/giftcards",
+      "url": "https://ontopo.com/he/il/bestof2026",
       "image": "https://www.mastercard.com/content/dam/mccom/eu/israel/mastercard-day/Ontopo%20-%20grid%201280x720%20-%202026-12.jpg",
       "category": "קולינריה ומסעדות",
       "validity": "10-11 בחודש",
@@ -1371,7 +1342,7 @@
         "📄 בכפוף לתקנון המלא של בית העסק"
       ],
       "description": "זמין לרכישה ב-10-11 בדצמבר 2026 ו-10-11 בינואר 2027.. תקף למסעדות המפורטות בעמוד הרכישה בלבד ולמשלמים בכרטיס מאסטרקארד. בכפוף לתקנון המלא. קוד קופון: MASTERCARDAY לתקנון",
-      "updated_at": "2026-12-01T12:44:39Z"
+      "updated_at": "2026-12-07T10:14:55Z"
     },
     {
       "id": "dominos-offer",
